@@ -1,5 +1,9 @@
 # Changelog
 
+## 3.5.3
+- License changed from MIT to GPL-3.0-or-later. The bundled JetBrains Mono font stays under the SIL Open Font License 1.1.
+- No changes to the theme or to how the extension works.
+
 ## 3.5.2
 - Commands, settings, notifications, documentation and changelog are now in English.
 - Marketplace listing: more keywords; build and release notes moved from the README to `DEVELOPMENT.md`.
