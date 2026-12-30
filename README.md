@@ -36,6 +36,8 @@ To switch fonts, use the `boringTheme.useJetBrainsMono` setting or the Command P
 
 The font is used only while the theme is active, and fonts you chose yourself are never changed. Before uninstalling the extension, switch to another theme so its font settings are removed.
 
-## Licenses
+## License
 
-boringTheme is released under the [MIT license](LICENSE). JetBrains Mono is released under the [SIL Open Font License 1.1](fonts/OFL.txt).
+Copyright (C) 2026 Paolo Raccuglia. Released under the GNU General Public License, version 3 or later: see the [`LICENSE`](LICENSE) file.
+
+The bundled JetBrains Mono font is not covered by the GPL: it is Copyright 2020 The JetBrains Mono Project Authors, released under the [SIL Open Font License 1.1](fonts/OFL.txt).
