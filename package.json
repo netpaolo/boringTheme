@@ -1,0 +1,82 @@
+{
+  "name": "boringtheme",
+  "displayName": "boringTheme",
+  "description": "A calm light theme inspired by Quiet Light, with higher contrast for less eye strain. Bundles the JetBrains Mono font.",
+  "version": "3.5.2",
+  "publisher": "anotherboringthing-com",
+  "author": "Paolo Raccuglia",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/netpaolo/boringTheme.git"
+  },
+  "icon": "icon.png",
+  "galleryBanner": {
+    "color": "#F5F5F5",
+    "theme": "light"
+  },
+  "pricing": "Free",
+  "engines": {
+    "vscode": "^1.70.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "color theme",
+    "light theme",
+    "light",
+    "quiet light",
+    "contrast",
+    "accessibility",
+    "wcag",
+    "low eye strain",
+    "jetbrains mono",
+    "font"
+  ],
+  "extensionKind": [
+    "ui"
+  ],
+  "main": "./extension.js",
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "boringTheme",
+        "uiTheme": "vs",
+        "path": "./themes/boringtheme-color-theme.json"
+      }
+    ],
+    "commands": [
+      {
+        "command": "boringTheme.useJetBrainsMono",
+        "title": "Use JetBrains Mono Font",
+        "category": "boringTheme"
+      },
+      {
+        "command": "boringTheme.useDefaultFonts",
+        "title": "Use VS Code Default Fonts",
+        "category": "boringTheme"
+      },
+      {
+        "command": "boringTheme.installFonts",
+        "title": "Install JetBrains Mono Font",
+        "category": "boringTheme"
+      }
+    ],
+    "configuration": {
+      "title": "boringTheme",
+      "properties": {
+        "boringTheme.useJetBrainsMono": {
+          "type": "boolean",
+          "default": true,
+          "scope": "application",
+          "markdownDescription": "While **boringTheme** is the active theme, use the bundled JetBrains Mono font in the editor, terminal, debug console, commit message box, inlay hints and CodeLens, at weight 500 (Medium) with ligatures. Font size and line height stay as you set them. When off, VS Code default fonts are used. Settings you chose yourself are never changed."
+        }
+      }
+    }
+  }
+}
