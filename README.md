@@ -17,12 +17,12 @@
 
 ## Installation
 
-1. In VS Code, open the **Extensions** view.
-2. Click **…** at the top of the view and choose **Install from VSIX...**
-3. Select the `boringtheme-<version>.vsix` file.
+1. Download the `.vsix` file from the [latest release](https://github.com/netpaolo/boringTheme/releases/latest).
+2. In VS Code, open the **Extensions** view.
+3. Click **…** at the top of the view, choose **Install from VSIX...** and select the file.
 4. Press `Ctrl+K Ctrl+T` (`Cmd+K Cmd+T` on macOS) and pick **boringTheme**.
 
-To build the `.vsix` file, see [DEVELOPMENT.md](DEVELOPMENT.md).
+To build it yourself, see [DEVELOPMENT.md](DEVELOPMENT.md).
 
 ## Font
 
